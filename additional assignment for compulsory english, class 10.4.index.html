@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Additional Assignment for Compulsory English, Class 10.4 — Afifah Azhara</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            peach: {
+              50: '#FFF8F5',
+              100: '#FFF1EA',
+              200: '#FFE5D9',
+              300: '#FFDAB9',
+              400: '#FFC299',
+              500: '#FFA07A',
+            },
+            glitter: {
+              50: '#FFF0F6',
+              100: '#FFE0ED',
+              200: '#FFB8D6',
+              300: '#FF85A1',
+              400: '#FF69B4',
+              500: '#F72585',
+              600: '#D91A70',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Pink Peach & Glittery Pink Aesthetics */
+    body {
+      background: linear-gradient(135deg, #FFF5F2 0%, #FFE5D9 42%, #FFD6E7 100%);
+      background-attachment: fixed;
+      color: #3D232E;
+      overflow-x: hidden;
+    }
+
+    /* Subtle animated shimmer overlay */
+    .glitter-bg {
+      background-image: 
+        radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.85) 0px, rgba(255, 255, 255, 0) 3px),
+        radial-gradient(circle at 75% 15%, rgba(255, 105, 180, 0.25) 0px, rgba(255, 105, 180, 0) 4px),
+        radial-gradient(circle at 42% 68%, rgba(255, 255, 255, 0.9) 0px, rgba(255, 255, 255, 0) 2.5px),
+        radial-gradient(circle at 86% 78%, rgba(247, 37, 133, 0.22) 0px, rgba(247, 37, 133, 0) 3.5px),
+        radial-gradient(circle at 12% 85%, rgba(255, 255, 255, 0.8) 0px, rgba(255, 255, 255, 0) 3px);
+      background-size: 260px 260px;
+      animation: sparkleDrift 18s linear infinite;
+    }
+
+    @keyframes sparkleDrift {
+      0% { background-position: 0px 0px, 0px 0px, 0px 0px, 0px 0px, 0px 0px; }
+      100% { background-position: 260px 260px, -260px 260px, 260px -260px, -260px -260px, 130px 260px; }
+    }
+
+    /* Frosted Glassmorphism Cards */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(255, 182, 206, 0.65);
+      box-shadow: 0 10px 30px -8px rgba(247, 37, 133, 0.12), 0 4px 12px -2px rgba(255, 160, 122, 0.14);
+    }
+
+    /* Glitter Gradient Button & Accent */
+    .btn-glitter {
+      background: linear-gradient(120deg, #FF85A1 0%, #FF69B4 45%, #F72585 100%);
+      background-size: 200% auto;
+      transition: all 0.35s ease;
+      box-shadow: 0 6px 20px -4px rgba(247, 37, 133, 0.42);
+    }
+    .btn-glitter:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -4px rgba(247, 37, 133, 0.55);
+    }
+
+    .text-glitter-gradient {
+      background: linear-gradient(120deg, #D91A70 0%, #F72585 50%, #FF758F 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Sparkle floating badge animation */
+    @keyframes floatSparkle {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.85; }
+      50% { transform: translateY(-6px) scale(1.12); opacity: 1; }
+    }
+    .sparkle-float {
+      animation: floatSparkle 3.5s ease-in-out infinite;
+    }
+
+    /* Smooth View Transitions */
+    .view-section {
+      animation: fadeSlideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF1EA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #FF85A1, #F72585);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col glitter-bg antialiased selection:bg-glitter-200 selection:text-glitter-600">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-50 glass-card border-b border-glitter-200/80 rounded-b-2xl mx-2 sm:mx-4 mt-2">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <!-- Brand / Student Badge -->
+      <button onclick="switchView('home')" class="flex items-center gap-3 text-left group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl btn-glitter flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+          <i data-lucide="sparkles" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-glitter-500">Class 10.4 • English Guide</span>
+          <span class="block font-serif font-bold text-base sm:text-lg text-[#3D232E] leading-tight">Afifah Azhara</span>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation Pills -->
+      <nav class="hidden md:flex items-center gap-2 bg-peach-100/80 p-1.5 rounded-2xl border border-glitter-200/60" aria-label="Main Navigation">
+        <button id="nav-home" onclick="switchView('home')" class="nav-pill px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2">
+          <i data-lucide="home" class="w-4 h-4"></i>
+          <span>Home</span>
+        </button>
+        <button id="nav-unit1" onclick="switchView('unit1')" class="nav-pill px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2">
+          <i data-lucide="compass" class="w-4 h-4"></i>
+          <span>Unit 1: Big Decisions</span>
+        </button>
+        <button id="nav-unit2" onclick="switchView('unit2')" class="nav-pill px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2">
+          <i data-lucide="book-open" class="w-4 h-4"></i>
+          <span>Unit 2: A Hard Life</span>
+        </button>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-glitter-50 text-glitter-600 border border-glitter-200 hover:bg-glitter-100 transition-colors" aria-label="Toggle Menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pb-4 pt-1 border-t border-glitter-100 space-y-2">
+      <button id="m-nav-home" onclick="switchView('home'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3 transition-all">
+        <i data-lucide="home" class="w-4 h-4"></i>
+        <span>Home / Overview</span>
+      </button>
+      <button id="m-nav-unit1" onclick="switchView('unit1'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3 transition-all">
+        <i data-lucide="compass" class="w-4 h-4"></i>
+        <span>Unit 1: Big Decisions</span>
+      </button>
+      <button id="m-nav-unit2" onclick="switchView('unit2'); toggleMobileMenu();" class="w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3 transition-all">
+        <i data-lucide="book-open" class="w-4 h-4"></i>
+        <span>Unit 2: A Hard Life</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10">
+
+    <!-- =========================================================
+         SECTION A: HOME / HERO VIEW
+         ========================================================= -->
+    <section id="view-home" class="view-section space-y-8">
+      <!-- Hero Banner -->
+      <div class="glass-card rounded-3xl p-6 sm:p-10 md:p-12 relative overflow-hidden">
+        <!-- Decorative Peach-Pink Orbs -->
+        <div class="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-gradient-to-br from-glitter-300/35 to-peach-300/40 blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 -left-16 w-72 h-72 rounded-full bg-gradient-to-tr from-peach-300/45 to-glitter-200/35 blur-2xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-3xl space-y-5">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-peach-200 to-glitter-100 border border-glitter-300/70 text-glitter-600 text-xs sm:text-sm font-bold shadow-sm sparkle-float">
+            <i data-lucide="sparkle" class="w-4 h-4 text-glitter-500"></i>
+            <span>Interactive Digital Study Guide</span>
+          </div>
+
+          <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-[#3D232E]">
+            Additional Assignment for <span class="text-glitter-gradient">Compulsory English, Class 10.4</span>
+          </h1>
+
+          <!-- Student Identity Card -->
+          <div class="inline-flex flex-wrap items-center gap-3 bg-white/85 border border-glitter-200 rounded-2xl px-4 py-3 shadow-sm">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-glitter-400 to-peach-400 flex items-center justify-center text-white font-bold text-base shadow-inner">
+              AA
+            </div>
+            <div>
+              <p class="text-xs uppercase tracking-wider font-semibold text-[#7A5263]">Prepared & Presented by</p>
+              <p class="text-base sm:text-lg font-bold text-[#3D232E]">Afifah Azhara <span class="text-glitter-500 font-semibold text-sm ml-1">• Class 10.4</span></p>
+            </div>
+          </div>
+
+          <p class="text-sm sm:text-base text-[#593A47] leading-relaxed">
+            Welcome to this interactive English digital learning guide! Designed to help classmates review key reading themes, master essential grammar formulas, memorize 30 core vocabulary words, and test understanding through self-checking quizzes for <strong>Unit 1: Big Decisions</strong> and <strong>Unit 2: A Hard Life</strong>.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="pt-2 flex flex-wrap gap-3 sm:gap-4">
+            <button onclick="switchView('unit1')" class="btn-glitter text-white font-semibold px-6 py-3.5 rounded-2xl flex items-center gap-2.5 text-sm sm:text-base">
+              <span>Explore Unit 1: Big Decisions</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <button onclick="switchView('unit2')" class="bg-white/90 hover:bg-peach-100 text-glitter-600 border-2 border-glitter-300 font-semibold px-6 py-3.5 rounded-2xl flex items-center gap-2.5 text-sm sm:text-base transition-all shadow-sm hover:shadow">
+              <span>Explore Unit 2: A Hard Life</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unit Cards & Live Quiz Score Dashboard -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Unit 1 Preview Card -->
+        <div class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-glitter-400 transition-all group">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-peach-200 text-[#6E3B2C] border border-peach-300">UNIT 1</span>
+              <span id="home-u1-badge" class="px-3 py-1 rounded-full text-xs font-semibold bg-glitter-50 text-glitter-600 border border-glitter-200">Quiz: Not taken yet</span>
+            </div>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E] group-hover:text-glitter-600 transition-colors">1. Big Decisions</h2>
+            <p class="text-sm text-[#593A47] leading-relaxed">
+              Explore life choices after finishing school—university, gap years, volunteering, bucket lists (<em>A List – Before I Settle Down</em>), and managing stress (<em>All About Stress</em>), alongside Present & Future Tenses.
+            </p>
+            <ul class="space-y-2 text-xs sm:text-sm text-[#4D303C]">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-glitter-500 shrink-0"></i> Present Tenses & Future Tenses Review</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-glitter-500 shrink-0"></i> 15 Key Vocabulary Terms with Examples</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-glitter-500 shrink-0"></i> 5-Question Interactive Practice Quiz</li>
+            </ul>
+          </div>
+          <button onclick="switchView('unit1')" class="mt-6 w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-peach-200 to-glitter-100 hover:from-glitter-400 hover:to-glitter-500 text-[#3D232E] hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2 border border-glitter-200">
+            <span>Open Unit 1 Study Module</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Unit 2 Preview Card -->
+        <div class="glass-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between hover:border-glitter-400 transition-all group">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-glitter-100 text-glitter-600 border border-glitter-200">UNIT 2</span>
+              <span id="home-u2-badge" class="px-3 py-1 rounded-full text-xs font-semibold bg-glitter-50 text-glitter-600 border border-glitter-200">Quiz: Not taken yet</span>
+            </div>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E] group-hover:text-glitter-600 transition-colors">2. A Hard Life</h2>
+            <p class="text-sm text-[#593A47] leading-relaxed">
+              Discover stories of abolitionists James Ramsay and Mary Prince, the history of UK bathing habits, and creative climate solutions alongside Narrative Tenses and <em>Used to / Would</em>.
+            </p>
+            <ul class="space-y-2 text-xs sm:text-sm text-[#4D303C]">
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-glitter-500 shrink-0"></i> Narrative Tenses & Used to / Would</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-glitter-500 shrink-0"></i> 15 Historical & Environmental Vocabulary Terms</li>
+              <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-glitter-500 shrink-0"></i> 5-Question Interactive Practice Quiz</li>
+            </ul>
+          </div>
+          <button onclick="switchView('unit2')" class="mt-6 w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-glitter-100 to-peach-200 hover:from-glitter-400 hover:to-glitter-500 text-[#3D232E] hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2 border border-glitter-200">
+            <span>Open Unit 2 Study Module</span>
+            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION B: UNIT 1 — BIG DECISIONS (SEPARATE VIEW)
+         ========================================================= -->
+    <section id="view-unit1" class="view-section hidden space-y-6">
+      <!-- Unit 1 Header Banner -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-peach-200 text-[#6E3B2C] text-xs font-bold mb-2">
+            <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+            <span>UNIT 1 • COMPULSORY ENGLISH</span>
+          </div>
+          <h1 class="font-serif text-2xl sm:text-4xl font-bold text-[#3D232E]">1. Big Decisions</h1>
+          <p class="text-sm text-[#593A47] mt-1">Future choices, resolutions, managing stress, Present Tenses & Future Tenses.</p>
+        </div>
+        <button onclick="switchView('home')" class="self-start md:self-center px-4 py-2.5 rounded-xl bg-white/80 hover:bg-peach-100 text-xs sm:text-sm font-semibold text-[#593A47] border border-glitter-200 flex items-center gap-2 transition-all">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Back to Home</span>
+        </button>
+      </div>
+
+      <!-- Unit 1 Sub-Navigation Tabs -->
+      <div class="flex flex-wrap gap-2 bg-white/70 p-2 rounded-2xl border border-glitter-200/80 shadow-sm">
+        <button onclick="switchSubTab('u1', 'overview')" id="u1-tab-overview" class="u1-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="file-text" class="w-4 h-4"></i>
+          <span>1. Topic & Theme</span>
+        </button>
+        <button onclick="switchSubTab('u1', 'grammar')" id="u1-tab-grammar" class="u1-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="layers" class="w-4 h-4"></i>
+          <span>2. Grammar Focus</span>
+        </button>
+        <button onclick="switchSubTab('u1', 'vocab')" id="u1-tab-vocab" class="u1-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="bookmark" class="w-4 h-4"></i>
+          <span>3. Key Vocabulary (15)</span>
+        </button>
+        <button onclick="switchSubTab('u1', 'quiz')" id="u1-tab-quiz" class="u1-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="help-circle" class="w-4 h-4"></i>
+          <span>4. Practice Quiz (5)</span>
+        </button>
+      </div>
+
+      <!-- UNIT 1 PANEL 1: TOPIC & THEME OVERVIEW -->
+      <div id="u1-panel-overview" class="u1-panel space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <h2 class="font-serif text-2xl font-bold text-[#3D232E] flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-glitter-100 text-glitter-600 flex items-center justify-center text-sm font-sans font-bold">1</span>
+            <span>Topic & Theme Overview</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#4D303C] leading-relaxed">
+            This unit is titled <strong>1 Big Decisions</strong> and focuses on making major life decisions after finishing school or when facing new life phases. Through the readings and discussions in this unit, students explore future options such as:
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            <div class="bg-peach-50/90 border border-peach-200 rounded-2xl p-4 flex items-start gap-3">
+              <i data-lucide="graduation-cap" class="w-5 h-5 text-glitter-500 shrink-0 mt-0.5"></i>
+              <span class="text-sm font-medium text-[#3D232E]">Attending university or joining practical skill courses</span>
+            </div>
+            <div class="bg-peach-50/90 border border-peach-200 rounded-2xl p-4 flex items-start gap-3">
+              <i data-lucide="briefcase" class="w-5 h-5 text-glitter-500 shrink-0 mt-0.5"></i>
+              <span class="text-sm font-medium text-[#3D232E]">Entering the workforce or taking a purposeful gap year</span>
+            </div>
+            <div class="bg-peach-50/90 border border-peach-200 rounded-2xl p-4 flex items-start gap-3">
+              <i data-lucide="heart-handshake" class="w-5 h-5 text-glitter-500 shrink-0 mt-0.5"></i>
+              <span class="text-sm font-medium text-[#3D232E]">Volunteering to gain experience and help communities</span>
+            </div>
+            <div class="bg-glitter-50/80 border border-glitter-200 rounded-2xl p-4 flex items-start gap-3">
+              <i data-lucide="list-checks" class="w-5 h-5 text-glitter-500 shrink-0 mt-0.5"></i>
+              <span class="text-sm font-medium text-[#3D232E]">Creating a bucket list before settling down (<em>A List – Before I Settle Down</em>)</span>
+            </div>
+            <div class="bg-glitter-50/80 border border-glitter-200 rounded-2xl p-4 flex items-start gap-3 sm:col-span-2">
+              <i data-lucide="sun" class="w-5 h-5 text-glitter-500 shrink-0 mt-0.5"></i>
+              <span class="text-sm font-medium text-[#3D232E]">Managing stress caused by life changes and academic/social pressures (<em>All About Stress</em>)</span>
+            </div>
+          </div>
+
+          <div class="bg-white/85 rounded-2xl p-5 border border-glitter-200 space-y-3">
+            <h3 class="font-bold text-base text-glitter-600 flex items-center gap-2">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Reading & Communication Focus</span>
+            </h3>
+            <ul class="space-y-2.5 text-sm text-[#4D303C]">
+              <li class="flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-glitter-400 mt-2 shrink-0"></span>
+                <span><strong>Reading:</strong> Blogs, personal stories, short articles (<em>A List – Before I Settle Down</em>, <em>All About Stress</em>), and dialogues to understand implied meanings (reading between the lines) and main ideas.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-2 h-2 rounded-full bg-glitter-400 mt-2 shrink-0"></span>
+                <span><strong>Speaking & Writing:</strong> Discussing the future, life plans, personal resolutions, expressing dissatisfaction, and sharing practical ways to manage stress.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIT 1 PANEL 2: GRAMMAR FOCUS -->
+      <div id="u1-panel-grammar" class="u1-panel hidden space-y-6">
+        <!-- Part A: Present Tenses -->
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-glitter-100 text-glitter-600 text-xs font-bold">PART A</span>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E] mt-2">Present Tenses (Review)</h2>
+            <p class="text-sm text-[#593A47] mt-1">
+              Reviews the use of present tenses to state facts/habits, ongoing or temporary situations, actions that started in the past and continue into or relate to the present, as well as annoying habits (<em>always + present continuous</em>).
+            </p>
+          </div>
+
+          <div id="u1-present-tenses-container" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+        </div>
+
+        <!-- Part B: Future Tenses -->
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-peach-200 text-[#6E3B2C] text-xs font-bold">PART B</span>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E] mt-2">Future Tenses (Review)</h2>
+            <p class="text-sm text-[#593A47] mt-1">
+              Reviews ways to express the future using <strong>be going to</strong>, <strong>will</strong>, and <strong>present continuous</strong> depending on the context of plans, intentions, fixed arrangements, and predictions.
+            </p>
+          </div>
+
+          <div id="u1-future-tenses-container" class="grid grid-cols-1 lg:grid-cols-3 gap-5"></div>
+        </div>
+      </div>
+
+      <!-- UNIT 1 PANEL 3: KEY VOCABULARY -->
+      <div id="u1-panel-vocab" class="u1-panel hidden space-y-5">
+        <div class="glass-card rounded-3xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E]">Unit 1 Key Vocabulary (15 Words & Phrases)</h2>
+            <p class="text-xs sm:text-sm text-[#593A47]">Search by word or meaning to study definitions and real-world example sentences.</p>
+          </div>
+          <div class="relative w-full sm:w-72">
+            <i data-lucide="search" class="w-4 h-4 text-glitter-500 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="u1-vocab-search" oninput="filterVocab('u1')" placeholder="Search Unit 1 vocabulary..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/90 border border-glitter-200 text-sm focus:outline-none focus:border-glitter-500" />
+          </div>
+        </div>
+        <div id="u1-vocab-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- UNIT 1 PANEL 4: PRACTICE QUIZ -->
+      <div id="u1-panel-quiz" class="u1-panel hidden space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-glitter-200 pb-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-glitter-100 text-glitter-600 text-xs font-bold">SELF-ASSESSMENT</span>
+              <h2 class="font-serif text-2xl font-bold text-[#3D232E] mt-1">Unit 1 Practice Quiz: Big Decisions</h2>
+              <p class="text-xs sm:text-sm text-[#593A47]">Answer all 5 multiple-choice questions, then click <strong>Check Answers & Score</strong>.</p>
+            </div>
+            <div id="u1-score-pill" class="hidden px-4 py-2 rounded-2xl bg-gradient-to-r from-glitter-500 to-peach-500 text-white font-bold text-sm shadow">
+              Score: 0 / 5
+            </div>
+          </div>
+
+          <div id="u1-quiz-questions" class="space-y-5"></div>
+
+          <div id="u1-quiz-feedback-banner" class="hidden rounded-2xl p-5 border"></div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button onclick="gradeQuiz('u1')" class="btn-glitter text-white font-bold px-6 py-3 rounded-2xl text-sm flex items-center gap-2">
+              <i data-lucide="check-circle" class="w-4 h-4"></i>
+              <span>Check Answers & Score</span>
+            </button>
+            <button onclick="resetQuiz('u1')" class="px-5 py-3 rounded-2xl bg-white hover:bg-peach-100 text-[#593A47] font-semibold text-sm border border-glitter-200 flex items-center gap-2 transition-all">
+              <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+              <span>Retake Quiz</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION C: UNIT 2 — A HARD LIFE (SEPARATE VIEW)
+         ========================================================= -->
+    <section id="view-unit2" class="view-section hidden space-y-6">
+      <!-- Unit 2 Header Banner -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-glitter-100 text-glitter-600 text-xs font-bold mb-2">
+            <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+            <span>UNIT 2 • COMPULSORY ENGLISH</span>
+          </div>
+          <h1 class="font-serif text-2xl sm:text-4xl font-bold text-[#3D232E]">2. A Hard Life</h1>
+          <p class="text-sm text-[#593A47] mt-1">Historical struggles, hygiene evolution, creative climate solutions, Narrative Tenses & Used to / Would.</p>
+        </div>
+        <button onclick="switchView('home')" class="self-start md:self-center px-4 py-2.5 rounded-xl bg-white/80 hover:bg-peach-100 text-xs sm:text-sm font-semibold text-[#593A47] border border-glitter-200 flex items-center gap-2 transition-all">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Back to Home</span>
+        </button>
+      </div>
+
+      <!-- Unit 2 Sub-Navigation Tabs -->
+      <div class="flex flex-wrap gap-2 bg-white/70 p-2 rounded-2xl border border-glitter-200/80 shadow-sm">
+        <button onclick="switchSubTab('u2', 'overview')" id="u2-tab-overview" class="u2-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="file-text" class="w-4 h-4"></i>
+          <span>1. Topic & Theme</span>
+        </button>
+        <button onclick="switchSubTab('u2', 'grammar')" id="u2-tab-grammar" class="u2-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="layers" class="w-4 h-4"></i>
+          <span>2. Grammar Focus</span>
+        </button>
+        <button onclick="switchSubTab('u2', 'vocab')" id="u2-tab-vocab" class="u2-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="bookmark" class="w-4 h-4"></i>
+          <span>3. Key Vocabulary (15)</span>
+        </button>
+        <button onclick="switchSubTab('u2', 'quiz')" id="u2-tab-quiz" class="u2-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2">
+          <i data-lucide="help-circle" class="w-4 h-4"></i>
+          <span>4. Practice Quiz (5)</span>
+        </button>
+      </div>
+
+      <!-- UNIT 2 PANEL 1: TOPIC & THEME OVERVIEW -->
+      <div id="u2-panel-overview" class="u2-panel space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <h2 class="font-serif text-2xl font-bold text-[#3D232E] flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl bg-glitter-100 text-glitter-600 flex items-center justify-center text-sm font-sans font-bold">2</span>
+            <span>Topic & Theme Overview</span>
+          </h2>
+          <p class="text-sm sm:text-base text-[#4D303C] leading-relaxed">
+            <strong>Unit 2: A Hard Life</strong> explores hard lives in the past, struggles against injustice and difficult living conditions, and creative solutions to environmental challenges:
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Theme Card 1 -->
+            <div class="bg-peach-50/95 border border-peach-200 rounded-2xl p-5 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-glitter-100 text-glitter-600 flex items-center justify-center">
+                <i data-lucide="scale" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-base text-[#3D232E]">History of the Slave Trade & Abolitionists</h3>
+              <p class="text-xs sm:text-sm text-[#593A47] leading-relaxed">
+                Reading <em>They Made a Difference: The Slave Trade</em> about <strong>James Ramsay</strong> (doctor, minister, and writer who documented the cruelty of slavery and influenced William Wilberforce) and <strong>Mary Prince</strong> (born into slavery in Bermuda, who published <em>The History of Mary Prince</em> in 1831, helping shift public opinion in Britain).
+              </p>
+            </div>
+
+            <!-- Theme Card 2 -->
+            <div class="bg-glitter-50/85 border border-glitter-200 rounded-2xl p-5 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-peach-200 text-[#6E3B2C] flex items-center justify-center">
+                <i data-lucide="droplets" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-base text-[#3D232E]">History of Hygiene & Bathing Habits in the UK</h3>
+              <p class="text-xs sm:text-sm text-[#593A47] leading-relaxed">
+                Reading <em>A Short History of Bathing in the UK</em> about how bathing evolved from medieval times and the early Victorian era to modern homes with indoor running water, comparing past and present daily habits.
+              </p>
+            </div>
+
+            <!-- Theme Card 3 -->
+            <div class="bg-peach-50/95 border border-peach-200 rounded-2xl p-5 space-y-2.5">
+              <div class="w-10 h-10 rounded-xl bg-glitter-100 text-glitter-600 flex items-center justify-center">
+                <i data-lucide="globe" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-base text-[#3D232E]">Creative Climate Solutions & Inventors</h3>
+              <p class="text-xs sm:text-sm text-[#593A47] leading-relaxed">
+                Reading <em>Creative Climate Solutions</em>—typhoon-resistant dome houses in the Philippines, painting mountains white in the Andes, spiral plowing in Australia, and Himalayan ice stupas—plus ornithologist & wildlife painter <strong>John James Audubon</strong> (<em>The Birds of America</em>).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIT 2 PANEL 2: GRAMMAR FOCUS -->
+      <div id="u2-panel-grammar" class="u2-panel hidden space-y-6">
+        <!-- Part A: Narrative Tenses -->
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-glitter-100 text-glitter-600 text-xs font-bold">PART A</span>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E] mt-2">Narrative Tenses Review</h2>
+            <p class="text-sm text-[#593A47] mt-1">
+              Narrative tenses are used to tell sequences of events, set scenes, and show time order in the past: <strong>Past Simple</strong> (completed actions), <strong>Past Continuous</strong> (actions in progress / interrupted), <strong>Past Perfect Simple</strong> (actions completed before another past action), and <strong>Past Perfect Continuous</strong> (duration up to a past point).
+            </p>
+          </div>
+
+          <div id="u2-narrative-tenses-container" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+
+          <!-- Narrative Tenses Original Examples -->
+          <div class="bg-gradient-to-r from-peach-100/90 to-glitter-50/90 border border-glitter-200 rounded-2xl p-5 space-y-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-glitter-600">Original Unit 2 Example Sentences</h4>
+            <ul class="space-y-2 text-sm text-[#3D232E]">
+              <li class="flex items-start gap-2"><i data-lucide="quote" class="w-4 h-4 text-glitter-500 shrink-0 mt-1"></i><span>Mary Prince <strong>wrote</strong> her life story after she <strong>had suffered</strong> years of cruel treatment.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="quote" class="w-4 h-4 text-glitter-500 shrink-0 mt-1"></i><span>While the farmers <strong>were plowing</strong> the fields in spirals, the strong wind <strong>blew</strong> less soil away.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="quote" class="w-4 h-4 text-glitter-500 shrink-0 mt-1"></i><span>By the time running water <strong>reached</strong> rural homes, many families <strong>had been waiting</strong> for decades.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Part B: Would and Used to -->
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-peach-200 text-[#6E3B2C] text-xs font-bold">PART B</span>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E] mt-2">Would and Used to (Past Habits and States)</h2>
+            <p class="text-sm text-[#593A47] mt-1">
+              <strong>Used to</strong> and <strong>would</strong> talk about past habits or repeated actions that no longer happen now. <strong>Used to</strong> works with both action verbs and stative verbs (<em>have, be, love, know</em>), whereas <strong>would</strong> is generally used only with <strong>action verbs</strong> (never stative verbs for ongoing past states).
+            </p>
+          </div>
+
+          <div id="u2-habits-tenses-container" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+
+          <!-- Used to & Would Original Examples -->
+          <div class="bg-gradient-to-r from-glitter-50/90 to-peach-100/90 border border-glitter-200 rounded-2xl p-5 space-y-2">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-glitter-600">Original Unit 2 Example Sentences</h4>
+            <ul class="space-y-2 text-sm text-[#3D232E]">
+              <li class="flex items-start gap-2"><i data-lucide="quote" class="w-4 h-4 text-glitter-500 shrink-0 mt-1"></i><span>In medieval times, wealthy people <strong>used to have</strong> wooden bathtubs filled with hot water.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="quote" class="w-4 h-4 text-glitter-500 shrink-0 mt-1"></i><span>When I was young, my grandfather <strong>would tell</strong> me stories about his childhood every evening.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="quote" class="w-4 h-4 text-glitter-500 shrink-0 mt-1"></i><span>People in the early 1800s <strong>didn't use to have</strong> hot running water inside their houses.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIT 2 PANEL 3: KEY VOCABULARY -->
+      <div id="u2-panel-vocab" class="u2-panel hidden space-y-5">
+        <div class="glass-card rounded-3xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-[#3D232E]">Unit 2 Key Vocabulary (15 Words & Phrases)</h2>
+            <p class="text-xs sm:text-sm text-[#593A47]">Search historical, social, and environmental vocabulary with clear definitions and examples.</p>
+          </div>
+          <div class="relative w-full sm:w-72">
+            <i data-lucide="search" class="w-4 h-4 text-glitter-500 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="u2-vocab-search" oninput="filterVocab('u2')" placeholder="Search Unit 2 vocabulary..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/90 border border-glitter-200 text-sm focus:outline-none focus:border-glitter-500" />
+          </div>
+        </div>
+        <div id="u2-vocab-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- UNIT 2 PANEL 4: PRACTICE QUIZ -->
+      <div id="u2-panel-quiz" class="u2-panel hidden space-y-6">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-glitter-200 pb-4">
+            <div>
+              <span class="px-3 py-1 rounded-full bg-glitter-100 text-glitter-600 text-xs font-bold">SELF-ASSESSMENT</span>
+              <h2 class="font-serif text-2xl font-bold text-[#3D232E] mt-1">Unit 2 Practice Quiz: A Hard Life</h2>
+              <p class="text-xs sm:text-sm text-[#593A47]">Answer all 5 multiple-choice questions, then click <strong>Check Answers & Score</strong>.</p>
+            </div>
+            <div id="u2-score-pill" class="hidden px-4 py-2 rounded-2xl bg-gradient-to-r from-glitter-500 to-peach-500 text-white font-bold text-sm shadow">
+              Score: 0 / 5
+            </div>
+          </div>
+
+          <div id="u2-quiz-questions" class="space-y-5"></div>
+
+          <div id="u2-quiz-feedback-banner" class="hidden rounded-2xl p-5 border"></div>
+
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <button onclick="gradeQuiz('u2')" class="btn-glitter text-white font-bold px-6 py-3 rounded-2xl text-sm flex items-center gap-2">
+              <i data-lucide="check-circle" class="w-4 h-4"></i>
+              <span>Check Answers & Score</span>
+            </button>
+            <button onclick="resetQuiz('u2')" class="px-5 py-3 rounded-2xl bg-white hover:bg-peach-100 text-[#593A47] font-semibold text-sm border border-glitter-200 flex items-center gap-2 transition-all">
+              <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+              <span>Retake Quiz</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto py-6 px-4 text-center text-xs sm:text-sm text-[#6E4758]">
+    <div class="max-w-6xl mx-auto glass-card rounded-2xl py-4 px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p class="font-semibold text-[#3D232E]">Additional Assignment for Compulsory English, Class 10.4</p>
+      <p>Created by <span class="font-bold text-glitter-600">Afifah Azhara</span> • Pink Peach & Glittery Pink Edition ✨</p>
+    </div>
+  </footer>
+
+  <!-- Custom Non-Blocking Toast Notification -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300">
+    <div class="glass-card border-glitter-400 rounded-2xl px-4 py-3 shadow-xl flex items-center gap-3 text-sm font-semibold text-[#3D232E]">
+      <i data-lucide="sparkles" class="w-4 h-4 text-glitter-500 shrink-0"></i>
+      <span id="toast-message">Notification</span>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DATA REPOSITORY (100% Faithful to Unit 1 & Unit 2 Study Material)
+    // =========================================================================
+    const studyData = {
+      u1: {
+        presentTenses: [
+          {
+            title: "Present Simple",
+            formulas: [
+              { label: "Affirmative", text: "Subject + Verb-1 (s/es for he, she, it) or Subject + am/is/are + Complement" },
+              { label: "Negative", text: "Subject + do/does + not + Verb-1 or Subject + am/is/are + not + Complement" },
+              { label: "Interrogative", text: "Do/Does + Subject + Verb-1? or Am/Is/Are + Subject + Complement?" }
+            ],
+            rules: "Time markers: always, usually, often, sometimes, every day/week, rarely. Used for routines, general truths, and permanent facts.",
+            examples: [
+              "I start my day with a short review of my goals.",
+              "She does not want to rush her career choice.",
+              "Do you plan to attend university next year?"
+            ]
+          },
+          {
+            title: "Present Continuous",
+            formulas: [
+              { label: "Affirmative", text: "Subject + am/is/are + Verb-ing" },
+              { label: "Negative", text: "Subject + am/is/are + not + Verb-ing" },
+              { label: "Interrogative", text: "Am/Is/Are + Subject + Verb-ing?" }
+            ],
+            rules: "Time markers: now, right now, at the moment, today, these days, always (to complain about annoying repeated behavior). Used for actions happening right now or temporary situations.",
+            examples: [
+              "Right now, I am thinking carefully about my next step after school.",
+              "He is not sleeping well because of exam stress.",
+              "Are they working on a volunteer project this month?"
+            ]
+          },
+          {
+            title: "Present Perfect",
+            formulas: [
+              { label: "Affirmative", text: "Subject + have/has + Verb-3 (Past Participle)" },
+              { label: "Negative", text: "Subject + have/has + not + Verb-3" },
+              { label: "Interrogative", text: "Have/Has + Subject + Verb-3?" }
+            ],
+            rules: "Time markers: just, already, yet, ever, never, since, for, recently. Used for life experiences or past events without a specific time whose results or relevance are felt in the present.",
+            examples: [
+              "I have made a resolution to manage my time better.",
+              "She has not decided which major to choose yet.",
+              "Have you ever tried a new hobby on your own?"
+            ]
+          },
+          {
+            title: "Present Perfect Continuous",
+            formulas: [
+              { label: "Affirmative", text: "Subject + have/has + been + Verb-ing" },
+              { label: "Negative", text: "Subject + have/has + not + been + Verb-ing" },
+              { label: "Interrogative", text: "Have/Has + Subject + been + Verb-ing?" }
+            ],
+            rules: "Time markers: for + duration of time, since + point in time, all day/morning, lately. Used to emphasize the duration of an activity that began in the past and is still continuing up to the present.",
+            examples: [
+              "I have been trying different ways to sleep earlier for a month.",
+              "They have not been practicing regularly this week.",
+              "Has he been studying for the test all afternoon?"
+            ]
+          }
+        ],
+        futureTenses: [
+          {
+            title: "Be going to",
+            formulas: [
+              { label: "Affirmative", text: "Subject + am/is/are + going to + Verb-1" },
+              { label: "Negative", text: "Subject + am/is/are + not + going to + Verb-1" },
+              { label: "Interrogative", text: "Am/Is/Are + Subject + going to + Verb-1?" }
+            ],
+            rules: "Time markers: tomorrow, next week/year, this weekend, soon. Generally used for intentions/plans that have already been thought about, or predictions based on visible evidence.",
+            examples: [
+              "I am going to take a gap year to gain real-world experience.",
+              "We are not going to stay up late before the exam.",
+              "Is she going to study medicine after high school?"
+            ]
+          },
+          {
+            title: "Will",
+            formulas: [
+              { label: "Affirmative", text: "Subject + will + Verb-1" },
+              { label: "Negative", text: "Subject + will not (won't) + Verb-1" },
+              { label: "Interrogative", text: "Will + Subject + Verb-1?" }
+            ],
+            rules: "Time markers: tomorrow, next month/year, in the future, I think, probably. Often used for predictions, spontaneous decisions, promises, or offers of help.",
+            examples: [
+              "I think learning a new skill will help you find good opportunities.",
+              "He won't regret taking that volunteer chance.",
+              "Will you join the discussion group tomorrow?"
+            ]
+          },
+          {
+            title: "Present Continuous (Future)",
+            formulas: [
+              { label: "Affirmative", text: "Subject + am/is/are + Verb-ing" },
+              { label: "Negative", text: "Subject + am/is/are + not + Verb-ing" },
+              { label: "Interrogative", text: "Am/Is/Are + Subject + Verb-ing?" }
+            ],
+            rules: "Time markers: tomorrow, tonight, on Friday, at 10 a.m., next week. Used for fixed future arrangements, often involving other people or a set time and place.",
+            examples: [
+              "I am meeting my counselor at 10 a.m. tomorrow.",
+              "They are not flying to Jakarta until next Monday.",
+              "Are you coming to the study session this evening?"
+            ]
+          }
+        ],
+        vocab: [
+          { word: "gap year", pos: "n.", def: "A break (usually a year) between finishing school and starting university or work.", ex: "Many students take a gap year to travel or do volunteer work before university." },
+          { word: "volunteer", pos: "n./v.", def: "A person who works freely without pay / to work without being paid.", ex: "She joined a volunteer medical organization to help local communities." },
+          { word: "resolution", pos: "n.", def: "A firm decision or determination to do or not do something, especially to change a habit.", ex: "My main resolution this school year is to manage my study schedule better." },
+          { word: "give up", pos: "phr. v.", def: "To quit or stop doing something (a habit or activity).", ex: "I decided to give up staying up late on school nights." },
+          { word: "take up", pos: "phr. v.", def: "To start doing a new hobby, interest, or activity.", ex: "He took up yoga a couple of years ago and really enjoys it." },
+          { word: "change your ways", pos: "phr. v.", def: "To improve or change your lifestyle or behavior (usually for the better).", ex: "After struggling with low grades, she decided to change her ways and study consistently." },
+          { word: "get into the habit (of)", pos: "phr. v.", def: "To start doing something regularly until it becomes a habit.", ex: "I am trying to get into the habit of reading English articles every morning." },
+          { word: "take the chance", pos: "phr. v.", def: "To seize an opportunity or risk doing something.", ex: "When the opportunity came up, he decided to take the chance and apply." },
+          { word: "settle down", pos: "phr. v.", def: "To start living a quieter, more stable life (such as starting a family or steady career).", ex: "They want to travel the world first before they settle down." },
+          { word: "get a degree", pos: "phr. v.", def: "To earn an academic qualification from a university or college.", ex: "After she gets a degree, she plans to work in environmental science." },
+          { word: "start a career", pos: "phr. v.", def: "To begin a professional working path.", ex: "He left school and started a career in digital design." },
+          { word: "get promoted", pos: "phr. v.", def: "To be raised to a higher position or rank at work.", ex: "Because of her hard work, she got promoted to team leader within two years." },
+          { word: "retire", pos: "v.", def: "To stop working permanently, usually because of reaching a certain age or personal choice.", ex: "My grandparents retired at sixty and now spend their time gardening." },
+          { word: "stress", pos: "n./v.", def: "Mental or emotional strain resulting from demanding circumstances / to subject to pressure.", ex: "Too much screen time and lack of sleep can increase daily stress." },
+          { word: "dissatisfaction", pos: "n.", def: "A feeling of being unhappy or not pleased with a situation.", ex: "He expressed dissatisfaction with how little time he had for rest." }
+        ],
+        quiz: [
+          {
+            q: "1. I ________ different ways to sleep earlier for a month to reduce my school stress.",
+            options: ["try", "have been trying", "am going to try", "will try"],
+            answer: 1,
+            explanation: "Use Present Perfect Continuous ('have been trying') with 'for a month' to emphasize the duration of an action that started in the past and continues up to the present."
+          },
+          {
+            q: "2. I ________ my career counselor at 10 a.m. tomorrow; we already booked the appointment.",
+            options: ["am meeting", "will meet", "have met", "meet"],
+            answer: 0,
+            explanation: "Use Present Continuous ('am meeting') for fixed future arrangements involving a set time and another person."
+          },
+          {
+            q: "3. Which phrasal verb means 'to start doing a new hobby, interest, or activity'?",
+            options: ["give up", "settle down", "take up", "retire"],
+            answer: 2,
+            explanation: "'Take up' means to start doing a new hobby, interest, or activity (e.g., 'He took up yoga a couple of years ago')."
+          },
+          {
+            q: "4. She has not decided which university major to choose ________.",
+            options: ["already", "yet", "ever", "since"],
+            answer: 1,
+            explanation: "'Yet' is used at the end of negative Present Perfect sentences to show something expected hasn't happened up to now."
+          },
+          {
+            q: "5. Before starting university, Rina wants to take a ________ so she can travel and do volunteer work for twelve months.",
+            options: ["gap year", "dissatisfaction", "resolution", "degree"],
+            answer: 0,
+            explanation: "A 'gap year' is a break (usually a year) between finishing school and starting university or work."
+          }
+        ]
+      },
+      u2: {
+        narrativeTenses: [
+          {
+            title: "Past Simple",
+            formulas: [
+              { label: "Positive", text: "Subject + Verb-2 (worked, wrote, saw)" },
+              { label: "Negative", text: "Subject + did not (didn't) + Verb-1" },
+              { label: "Interrogative", text: "Did + Subject + Verb-1?" }
+            ],
+            rules: "Time markers: yesterday, in 1788, in 1831, then, when. Used for completed events in the past or short actions that interrupt another action.",
+            examples: ["Mary Prince published her autobiography in 1831."]
+          },
+          {
+            title: "Past Continuous",
+            formulas: [
+              { label: "Positive", text: "Subject + was/were + Verb-ing (was sailing, were working)" },
+              { label: "Negative", text: "Subject + was not (wasn't) / were not (weren't) + Verb-ing" },
+              { label: "Interrogative", text: "Was/Were + Subject + Verb-ing?" }
+            ],
+            rules: "Time markers: while, when, at that moment. Used to set the scene/background or describe an action in progress when another event happened.",
+            examples: ["While the farmers were plowing the fields in spirals, the strong wind blew less soil away."]
+          },
+          {
+            title: "Past Perfect Simple",
+            formulas: [
+              { label: "Positive", text: "Subject + had + Verb-3 (had died, had published)" },
+              { label: "Negative", text: "Subject + had not (hadn't) + Verb-3" },
+              { label: "Interrogative", text: "Had + Subject + Verb-3?" }
+            ],
+            rules: "Time markers: before, by the time, after, already. Used to emphasize an event that happened earlier than another past event.",
+            examples: ["Mary Prince wrote her life story after she had suffered years of cruel treatment."]
+          },
+          {
+            title: "Past Perfect Continuous",
+            formulas: [
+              { label: "Positive", text: "Subject + had been + Verb-ing (had been working)" },
+              { label: "Negative", text: "Subject + had not been (hadn't been) + Verb-ing" },
+              { label: "Interrogative", text: "Had + Subject + been + Verb-ing?" }
+            ],
+            rules: "Time markers: for, since, how long. Used to emphasize the length/duration of a process before a point in the past.",
+            examples: ["By the time running water reached rural homes, many families had been waiting for decades."]
+          }
+        ],
+        habitsTenses: [
+          {
+            title: "Used to (Past Habits & States)",
+            formulas: [
+              { label: "Positive", text: "Subject + used to + Verb-1 (used to play, used to have)" },
+              { label: "Negative", text: "Subject + didn't use to + Verb-1" },
+              { label: "Interrogative", text: "Did + Subject + use to + Verb-1?" }
+            ],
+            rules: "Paired with: when I was a child, in medieval times, in the olden days, in the 1930s. Can be used with BOTH action verbs and stative verbs (be, have, love, like, know).",
+            examples: [
+              "In medieval times, wealthy people used to have wooden bathtubs filled with hot water.",
+              "People in the early 1800s didn't use to have hot running water inside their houses."
+            ]
+          },
+          {
+            title: "Would (Repeated Past Actions)",
+            formulas: [
+              { label: "Positive", text: "Subject + would ('d) + Verb-1 (would play, 'd sit)" },
+              { label: "Negative", text: "Subject + would not (wouldn't) + Verb-1" },
+              { label: "Interrogative", text: "Would + Subject + Verb-1?" }
+            ],
+            rules: "Paired with past time expressions. Used ONLY with action verbs for repeated past habits—NEVER with stative verbs (be, have, love, like, know) to describe past states.",
+            examples: [
+              "When I was young, my grandfather would tell me stories about his childhood every evening."
+            ]
+          }
+        ],
+        vocab: [
+          { word: "Abolitionist", pos: "n.", def: "Someone who campaigns to end slavery.", ex: "Abolitionists worked together to end the cruel system of slavery." },
+          { word: "Cruel", pos: "adj.", def: "Causing pain or suffering on purpose; unkind.", ex: "Some slave owners treated workers in a very cruel way." },
+          { word: "Demolish", pos: "v.", def: "To destroy or tear down completely.", ex: "Campaigners wanted to demolish unjust systems and old buildings alike." },
+          { word: "Enrage", pos: "v.", def: "To make someone very angry.", ex: "Stories of unfair treatment enraged people who cared about human rights." },
+          { word: "Smash", pos: "v.", def: "To break or destroy forcefully.", ex: "Activists fought tirelessly to smash slavery laws." },
+          { word: "Fierce", pos: "adj.", def: "Powerful, intense, or violent.", ex: "Dome-shaped houses in the Philippines are built to withstand fierce typhoons." },
+          { word: "Medieval", pos: "adj.", def: "Relating to the Middle Ages.", ex: "In medieval times, people often used instruction books to learn about personal hygiene." },
+          { word: "Hygiene", pos: "n.", def: "Practices that keep people and places clean to stay healthy.", ex: "Better awareness of hygiene helped improve public health in crowded cities." },
+          { word: "In the olden days", pos: "phrase", def: "In the past; long ago.", ex: "In the olden days, many families had to carry water from outside." },
+          { word: "Nowadays", pos: "adv.", def: "At the present time; in modern days.", ex: "Nowadays, most children play electronic games instead of only wooden toys." },
+          { word: "A decade ago", pos: "phrase", def: "Ten years ago.", ex: "A decade ago, fewer people talked about climate solutions in daily life." },
+          { word: "Destruction", pos: "n.", def: "Severe damage or ruin.", ex: "Wildfires can cause massive destruction to forests, homes, and farmland." },
+          { word: "Soil", pos: "n.", def: "The top layer of earth in which plants grow.", ex: "Plowing in spirals prevents strong winds from blowing away the soil." },
+          { word: "Glacier", pos: "n.", def: "A large mass of ice that moves slowly over land.", ex: "Rising temperatures cause glaciers around the world to melt." },
+          { word: "Migration", pos: "n.", def: "The seasonal movement of animals or birds from one place to another.", ex: "John James Audubon helped people understand bird migration better." }
+        ],
+        quiz: [
+          {
+            q: "1. Mary Prince wrote her life story after she ________ years of cruel treatment.",
+            options: ["was suffering", "had suffered", "would suffer", "suffers"],
+            answer: 1,
+            explanation: "Use Past Perfect Simple ('had suffered') to show an action completed earlier than another past event ('wrote')."
+          },
+          {
+            q: "2. Which sentence is grammatically CORRECT regarding past states?",
+            options: [
+              "In medieval times, wealthy people would have wooden bathtubs.",
+              "In medieval times, wealthy people used to have wooden bathtubs.",
+              "People in the early 1800s wouldn't have hot running water.",
+              "People in the early 1800s didn't used to have running water."
+            ],
+            answer: 1,
+            explanation: "'Have' (possession) is a stative verb, so we must use 'used to have' rather than 'would have' to describe an ongoing past state."
+          },
+          {
+            q: "3. By the time running water reached rural homes, many families ________ for decades.",
+            options: ["had been waiting", "were waiting", "used to wait", "waited"],
+            answer: 0,
+            explanation: "Use Past Perfect Continuous ('had been waiting') with 'for decades' to emphasize the duration of a process before a point in the past."
+          },
+          {
+            q: "4. Someone who actively campaigns to end slavery is called an ________.",
+            options: ["ornithologist", "abolitionist", "inventor", "architect"],
+            answer: 1,
+            explanation: "An 'abolitionist' is someone who campaigns to end slavery (such as James Ramsay and Mary Prince)."
+          },
+          {
+            q: "5. Dome-shaped houses in the Philippines are specifically built to withstand ________ typhoons.",
+            options: ["medieval", "fierce", "cruel", "seasonal"],
+            answer: 1,
+            explanation: "'Fierce' means powerful, intense, or violent—used to describe severe storms and typhoons."
+          }
+        ]
+      }
+    };
+
+    // State tracking
+    const state = {
+      currentView: 'home',
+      u1SubTab: 'overview',
+      u2SubTab: 'overview',
+      scores: { u1: null, u2: null }
+    };
+
+    // =========================================================================
+    // VIEW & TAB NAVIGATION
+    // =========================================================================
+    function switchView(viewName) {
+      state.currentView = viewName;
+
+      // Hide all main views
+      ['home', 'unit1', 'unit2'].forEach(v => {
+        const el = document.getElementById(`view-${v}`);
+        if (el) el.classList.add('hidden');
+      });
+
+      // Show selected view
+      const target = document.getElementById(`view-${viewName}`);
+      if (target) {
+        target.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Update Desktop & Mobile Nav Pill Styles
+      ['home', 'unit1', 'unit2'].forEach(v => {
+        const deskBtn = document.getElementById(`nav-${v}`);
+        const mobBtn = document.getElementById(`m-nav-${v}`);
+        const isActive = v === viewName;
+
+        if (deskBtn) {
+          deskBtn.className = isActive
+            ? 'nav-pill px-4 py-2 rounded-xl text-sm font-bold transition-all flex items-center gap-2 btn-glitter text-white'
+            : 'nav-pill px-4 py-2 rounded-xl text-sm font-semibold transition-all flex items-center gap-2 text-[#593A47] hover:bg-white/80 hover:text-glitter-600';
+        }
+        if (mobBtn) {
+          mobBtn.className = isActive
+            ? 'w-full text-left px-4 py-3 rounded-xl text-sm font-bold flex items-center gap-3 btn-glitter text-white'
+            : 'w-full text-left px-4 py-3 rounded-xl text-sm font-semibold flex items-center gap-3 text-[#593A47] hover:bg-peach-100';
+        }
+      });
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function switchSubTab(unit, tabName) {
+      state[`${unit}SubTab`] = tabName;
+      const tabs = ['overview', 'grammar', 'vocab', 'quiz'];
+
+      tabs.forEach(t => {
+        const btn = document.getElementById(`${unit}-tab-${t}`);
+        const panel = document.getElementById(`${unit}-panel-${t}`);
+        const isActive = t === tabName;
+
+        if (panel) {
+          panel.classList.toggle('hidden', !isActive);
+        }
+        if (btn) {
+          btn.className = isActive
+            ? `${unit}-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 btn-glitter text-white shadow`
+            : `${unit}-subtab flex-1 sm:flex-none px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center justify-center gap-2 text-[#593A47] hover:bg-peach-100`;
+        }
+      });
+    }
+
+    // =========================================================================
+    // RENDER GRAMMAR CARDS
+    // =========================================================================
+    function createGrammarCard(item, accentColor = 'glitter') {
+      const badgeClass = accentColor === 'peach'
+        ? 'bg-peach-200 text-[#6E3B2C] border-peach-300'
+        : 'bg-glitter-100 text-glitter-600 border-glitter-200';
+
+      const formulasHtml = item.formulas.map(f => `
+        <div class="bg-white/90 rounded-xl p-3 border border-glitter-100">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-glitter-500 block">${f.label}</span>
+          <code class="text-xs sm:text-sm font-semibold text-[#3D232E] block mt-0.5">${f.text}</code>
+        </div>
+      `).join('');
+
+      const examplesHtml = item.examples.map(ex => `
+        <li class="flex items-start gap-2 text-xs sm:text-sm text-[#4D303C]">
+          <span class="text-glitter-500 font-bold">•</span>
+          <span>${ex}</span>
+        </li>
+      `).join('');
+
+      return `
+        <div class="bg-gradient-to-br from-white/90 to-peach-50/80 border border-glitter-200 rounded-2xl p-5 flex flex-col justify-between space-y-4 shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-[#3D232E]">${item.title}</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${badgeClass}">Formula</span>
+            </div>
+            <div class="space-y-2">${formulasHtml}</div>
+            <p class="text-xs text-[#593A47] bg-peach-100/70 rounded-xl p-3 border border-peach-200 leading-relaxed">
+              <strong>Rules & Markers:</strong> ${item.rules}
+            </p>
+          </div>
+          <div class="pt-2 border-t border-glitter-100">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-glitter-600 block mb-1.5">Examples</span>
+            <ul class="space-y-1.5">${examplesHtml}</ul>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAllGrammar() {
+      document.getElementById('u1-present-tenses-container').innerHTML =
+        studyData.u1.presentTenses.map(item => createGrammarCard(item, 'glitter')).join('');
+      document.getElementById('u1-future-tenses-container').innerHTML =
+        studyData.u1.futureTenses.map(item => createGrammarCard(item, 'peach')).join('');
+      document.getElementById('u2-narrative-tenses-container').innerHTML =
+        studyData.u2.narrativeTenses.map(item => createGrammarCard(item, 'glitter')).join('');
+      document.getElementById('u2-habits-tenses-container').innerHTML =
+        studyData.u2.habitsTenses.map(item => createGrammarCard(item, 'peach')).join('');
+    }
+
+    // =========================================================================
+    // RENDER & FILTER VOCABULARY CARDS
+    // =========================================================================
+    function renderVocab(unit, query = '') {
+      const grid = document.getElementById(`${unit}-vocab-grid`);
+      const q = query.trim().toLowerCase();
+      const items = studyData[unit].vocab.filter(v =>
+        v.word.toLowerCase().includes(q) ||
+        v.def.toLowerCase().includes(q) ||
+        v.ex.toLowerCase().includes(q)
+      );
+
+      if (items.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full glass-card rounded-2xl p-8 text-center text-sm text-[#593A47]">
+            No vocabulary terms matched "<strong>${query}</strong>". Try another keyword!
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items.map((v, idx) => `
+        <div class="glass-card rounded-2xl p-5 flex flex-col justify-between hover:border-glitter-400 transition-all">
+          <div class="space-y-2">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="font-bold text-base sm:text-lg text-[#3D232E]">${v.word}</h3>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-peach-200 text-[#6E3B2C] shrink-0">${v.pos}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-[#4D303C] leading-relaxed">${v.def}</p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-glitter-100">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-glitter-500 block mb-1">Example</span>
+            <p class="text-xs italic text-[#593A47]">"${v.ex}"</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterVocab(unit) {
+      const input = document.getElementById(`${unit}-vocab-search`);
+      renderVocab(unit, input ? input.value : '');
+    }
+
+    // =========================================================================
+    // RENDER, GRADE & RESET INTERACTIVE QUIZZES
+    // =========================================================================
+    function renderQuiz(unit) {
+      const container = document.getElementById(`${unit}-quiz-questions`);
+      const questions = studyData[unit].quiz;
+
+      container.innerHTML = questions.map((item, qIdx) => {
+        const optionsHtml = item.options.map((opt, oIdx) => `
+          <label id="${unit}-q${qIdx}-opt${oIdx}-label" class="flex items-center gap-3 p-3.5 rounded-xl bg-white/85 hover:bg-peach-50 border border-glitter-200 cursor-pointer transition-all">
+            <input type="radio" name="${unit}-q${qIdx}" value="${oIdx}" class="w-4 h-4 accent-[#F72585] cursor-pointer" />
+            <span class="text-xs sm:text-sm font-medium text-[#3D232E]">${opt}</span>
+          </label>
+        `).join('');
+
+        return `
+          <div id="${unit}-q${qIdx}-card" class="bg-peach-50/70 border border-glitter-200 rounded-2xl p-5 space-y-3 transition-all">
+            <p class="font-bold text-sm sm:text-base text-[#3D232E]">${item.q}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              ${optionsHtml}
+            </div>
+            <div id="${unit}-q${qIdx}-exp" class="hidden text-xs sm:text-sm rounded-xl p-3 mt-2"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function gradeQuiz(unit) {
+      const questions = studyData[unit].quiz;
+      let score = 0;
+      let unanswered = 0;
+
+      questions.forEach((item, qIdx) => {
+        const selected = document.querySelector(`input[name="${unit}-q${qIdx}"]:checked`);
+        if (!selected) unanswered++;
+      });
+
+      if (unanswered > 0) {
+        showToast(`Please answer all ${questions.length} questions before checking your score (${unanswered} remaining).`);
+        return;
+      }
+
+      questions.forEach((item, qIdx) => {
+        const selected = document.querySelector(`input[name="${unit}-q${qIdx}"]:checked`);
+        const userAns = parseInt(selected.value, 10);
+        const isCorrect = userAns === item.answer;
+        if (isCorrect) score++;
+
+        const card = document.getElementById(`${unit}-q${qIdx}-card`);
+        const expBox = document.getElementById(`${unit}-q${qIdx}-exp`);
+
+        // Highlight options
+        item.options.forEach((_, oIdx) => {
+          const lbl = document.getElementById(`${unit}-q${qIdx}-opt${oIdx}-label`);
+          lbl.classList.remove('bg-white/85', 'hover:bg-peach-50', 'border-glitter-200', 'bg-emerald-50', 'border-emerald-400', 'bg-rose-50', 'border-rose-400');
+
+          if (oIdx === item.answer) {
+            lbl.classList.add('bg-emerald-50', 'border-emerald-400');
+          } else if (oIdx === userAns && !isCorrect) {
+            lbl.classList.add('bg-rose-50', 'border-rose-400');
+          } else {
+            lbl.classList.add('bg-white/70', 'border-glitter-100');
+          }
+        });
+
+        card.classList.remove('border-glitter-200', 'border-emerald-400', 'border-rose-400');
+        card.classList.add(isCorrect ? 'border-emerald-400' : 'border-rose-400');
+
+        expBox.classList.remove('hidden', 'bg-emerald-100/80', 'text-emerald-900', 'bg-rose-100/80', 'text-rose-900');
+        if (isCorrect) {
+          expBox.classList.add('bg-emerald-100/80', 'text-emerald-900');
+          expBox.innerHTML = `<strong>Correct!</strong> ${item.explanation}`;
+        } else {
+          expBox.classList.add('bg-rose-100/80', 'text-rose-900');
+          expBox.innerHTML = `<strong>Incorrect.</strong> Correct answer: <strong>${item.options[item.answer]}</strong>. ${item.explanation}`;
+        }
+      });
+
+      // Update Score UI
+      state.scores[unit] = score;
+      const scorePill = document.getElementById(`${unit}-score-pill`);
+      scorePill.textContent = `Score: ${score} / ${questions.length}`;
+      scorePill.classList.remove('hidden');
+
+      const homeBadge = document.getElementById(`home-${unit}-badge`);
+      if (homeBadge) {
+        homeBadge.textContent = `Quiz Score: ${score} / ${questions.length}`;
+        homeBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-300';
+      }
+
+      const banner = document.getElementById(`${unit}-quiz-feedback-banner`);
+      banner.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-300', 'text-emerald-900', 'bg-peach-100', 'border-glitter-300', 'text-[#3D232E]');
+      if (score === questions.length) {
+        banner.classList.add('bg-emerald-50', 'border-emerald-300', 'text-emerald-900');
+        banner.innerHTML = `<p class="font-bold text-base">Sparkling Job! You scored ${score} / ${questions.length} (100%)! ✨</p><p class="text-xs sm:text-sm mt-1">You mastered every grammar rule and vocabulary item in this unit.</p>`;
+      } else {
+        banner.classList.add('bg-peach-100', 'border-glitter-300', 'text-[#3D232E]');
+        banner.innerHTML = `<p class="font-bold text-base">You scored ${score} / ${questions.length}!</p><p class="text-xs sm:text-sm mt-1">Review the highlighted explanations above and click "Retake Quiz" whenever you want to try again.</p>`;
+      }
+
+      showToast(`Quiz graded! Your score: ${score} / ${questions.length}`);
+    }
+
+    function resetQuiz(unit) {
+      renderQuiz(unit);
+      document.getElementById(`${unit}-score-pill`).classList.add('hidden');
+      document.getElementById(`${unit}-quiz-feedback-banner`).classList.add('hidden');
+      showToast('Quiz reset! Ready for a fresh attempt.');
+    }
+
+    // =========================================================================
+    // NON-BLOCKING TOAST HELPER
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      box.classList.remove('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+      }, 3500);
+    }
+
+    // =========================================================================
+    // INITIALIZATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      renderAllGrammar();
+      renderVocab('u1');
+      renderVocab('u2');
+      renderQuiz('u1');
+      renderQuiz('u2');
+      switchView('home');
+      switchSubTab('u1', 'overview');
+      switchSubTab('u2', 'overview');
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
